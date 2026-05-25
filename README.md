@@ -51,3 +51,32 @@ Frontend → Gateway (8080) → Microservicios
 ## 📁 Configuración
 
 Archivo principal:
+
+## Pruebas realizadas
+
+### Gateway
+- [x] Gateway iniciado correctamente en puerto 8080
+- [x] Routing funcional hacia microservicios
+- [x] Comunicación correcta con Docker containers
+
+### Auth
+- [x] POST `/api/auth/register`
+- [x] POST `/api/auth/login`
+- [x] Generación correcta de JWT
+
+### Usuarios
+- [x] GET `/api/usuarios`
+- [x] Validación JWT correcta
+- [x] Respuesta 200 OK
+
+### Legajos
+- [x] GET `/api/legajos`
+- [x] Respuesta 200 OK
+
+### Casilleros
+- [x] GET `/api/casilleros`
+- [x] Respuesta 200 OK
+
+### Seguridad
+- [x] JWT transmitido correctamente mediante Gateway
+- [x] Roles USER/ADMIN reconocidos correctamente
